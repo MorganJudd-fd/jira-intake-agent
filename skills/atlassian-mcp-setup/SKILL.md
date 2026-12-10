@@ -22,7 +22,7 @@ with OAuth authentication. No npm packages or API tokens required.
 ### Option A: User scope (recommended for individual use)
 
 ```bash
-claude mcp add --transport sse atlassian https://mcp.atlassian.com/v1/sse --scope user
+claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp --scope user
 ```
 
 ### Option B: Project scope (shared via .mcp.json)
@@ -70,7 +70,7 @@ If tokens expire or you need to re-authenticate:
 
 ```bash
 claude mcp remove atlassian --scope user
-claude mcp add --transport sse atlassian https://mcp.atlassian.com/v1/sse --scope user
+claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp --scope user
 ```
 
 Then trigger any Atlassian tool to reopen the OAuth flow.
